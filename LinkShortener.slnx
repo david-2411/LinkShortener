@@ -2,4 +2,13 @@
   <Folder Name="/src/">
     <Project Path="src/LinkShortener.Api/LinkShortener.Api.csproj" />
   </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Analytics/">
+    <Project
+      Path="src/Modules/Analytics/LinkShortener.Modules.Analytics/LinkShortener.Modules.Analytics.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/ShortLinks/">
+    <Project
+      Path="src/Modules/ShortLinks/LinkShortener.Modules.ShortLinks/LinkShortener.Modules.ShortLinks.csproj" />
+  </Folder>
 </Solution>
